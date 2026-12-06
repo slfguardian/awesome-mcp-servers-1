@@ -552,6 +552,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[xctools](https://github.com/nzrsky/xctools-mcp-server)** - 🍎 MCP server for Xcode's xctrace, xcrun, xcodebuild.
 - **[YouTube](https://github.com/anaisbetts/mcp-youtube)** - Fetch YouTube subtitles
 - **[Yuga Planner](https://github.com/blackopsrepl/yuga-planner)** - AI Task schedule planning with LLamaIndex and Timefold: breaks down a task description and schedules it around an existing calendar
+- **[SLF Guardian](https://github.com/slfguardian/slf-guardian-mcp)** - Pre-action security checks an agent calls before installing a package, running a command, delivering code, reading untrusted content or trusting a link. Six tools (code audit, package, prompt injection, command, domain, site scan) return pass/warn/review/block. Remote endpoint https://mcp.slfguardian.com/mcp; 50 free calls with a key from POST /v1/keys, then x402 per call in USDC on Base.
 
 ## Clients
 
